@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/01. Capa de Acceso a Datos/">
+    <Project Path="AppCitasPeluqueria.AccesoDatos/AppCitasPeluqueria.AccesoDatos.csproj" />
+    <Project Path="AppCitasPeluqueria.Entities/AppCitasPeluqueria.Entities.csproj" />
+    <Project Path="AppCitasPeluqueria.Repositorio/AppCitasPeluqueria.Repositorio.csproj" />
+  </Folder>
+  <Folder Name="/02. Capa de Negocio/">
+    <Project Path="AppCitasPeluqueria.Negocio/AppCitasPeluqueria.Negocio.csproj" />
+  </Folder>
+  <Folder Name="/03. Capa Transversal/">
+    <Project Path="AppCitasPeluqueria.DTO/AppCitasPeluqueria.DTO.csproj" />
+  </Folder>
+  <Folder Name="/04. Capa de Servidor/">
+    <Project Path="AppCitasPeluqueria.API/AppCitasPeluqueria.API.csproj" />
+  </Folder>
+  <Folder Name="/05. Capa Cliente/">
+    <Project Path="AppCitasPeluqueria.Cliente/AppCitasPeluqueria.Cliente.csproj" />
+  </Folder>
+</Solution>
